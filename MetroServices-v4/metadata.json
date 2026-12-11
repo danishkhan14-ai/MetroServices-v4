@@ -1,0 +1,7 @@
+{
+  "name": "METRO ALL IN SERVICES - Universal Marketplace",
+  "description": "A premium universal platform providing elite Event Management, Construction Supplies, and Social Documentation services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
